@@ -5,8 +5,8 @@ class in CRUDManager
   * [[#description][Description]]
   * [[#properties][Properties]]
   * [[#events][Events]]
-  * [[#Constructor(s)][Constructor(s)]]
-  * [[#Public_Methods][Public Methods]]
+  * [[#constructors][Constructor(s)]]
+  * [[#public-methods][Public Methods]]
 *** Description
 The CRUDManager allows you to control your database with ease, the CRUDManager takes care of opening new connection and closing it, it takes care of garbage collection, etc... It's so simple, that you only have to provide server information and then make calls to the appropriate functions, and the class will take care of the rest.
 
