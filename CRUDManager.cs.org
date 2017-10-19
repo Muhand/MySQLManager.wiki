@@ -2,8 +2,9 @@
 class in CRUDManager
 
 ** Table of Contents
-  * [[#Description][Description]]
-  * [[#Events][Events]]
+  * [[#description][Description]]
+  * [[#properties][Properties]]
+  * [[#events][Events]]
   * [[#Constructor(s)][Constructor(s)]]
   * [[#Public_Methods][Public Methods]]
 *** Description
