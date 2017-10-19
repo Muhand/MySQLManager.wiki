@@ -6,7 +6,7 @@ _Important to keep in mind that even though this API exists, each function still
 * ### MySQLManager
   * **CRUDManager**
       * **Classes**
-        * [CRUDManager.cs](CRUDManager.cs)
+        * [CRUDManager.cs](https://github.com/Muhand/MySQLManager/wiki/CRUDManager.cs)
         * **Helpers**
           * AssignmentList.cs **-TO BE ADDED**
           * Columns.cs **-TO BE ADDED**
