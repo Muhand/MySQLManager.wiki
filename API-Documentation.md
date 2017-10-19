@@ -6,25 +6,25 @@ _Important to keep in mind that even though this API exists, each function still
 * ### MySQLManager
   * **CRUDManager**
       * **Classes**
-        * CRUDManager.cs
+        * [CRUDManager.cs](CRUDManager.cs)
         * **Helpers**
-          * AssignmentList.cs
-          * Columns.cs
-          * ConnectionCredentials.cs
-          * Field.cs
-          * Values.cs
+          * AssignmentList.cs **-TO BE ADDED**
+          * Columns.cs **-TO BE ADDED**
+          * ConnectionCredentials.cs **-TO BE ADDED**
+          * Field.cs **-TO BE ADDED**
+          * Values.cs **-TO BE ADDED**
       * **Enumerations**
-        * ExecutionOptions.cs
-        * FailedToCreate.cs
-        * FailedToDelete.cs
-        * FailedToExecute.cs
-        * FailedToRead.cs
-        * FailedToUpdate.cs
+        * ExecutionOptions.cs **-TO BE ADDED**
+        * FailedToCreate.cs **-TO BE ADDED**
+        * FailedToDelete.cs **-TO BE ADDED**
+        * FailedToExecute.cs **-TO BE ADDED**
+        * FailedToRead.cs **-TO BE ADDED**
+        * FailedToUpdate.cs **-TO BE ADDED**
       * **Events**
-        * ConnectionFailedToCloseEventArgs.cs
-        * ConnectionFailedToOpenEventArgs.cs
-        * FailedToCreateEventArgs.cs
-        * FailedToDeleteEventArgs.cs
-        * FailedToExecuteCustomQueryEventArgs.cs
-        * FailedToReadEventArgs.cs
-        * FailedToUpdateEventArgs.cs
+        * ConnectionFailedToCloseEventArgs.cs **-TO BE ADDED**
+        * ConnectionFailedToOpenEventArgs.cs **-TO BE ADDED**
+        * FailedToCreateEventArgs.cs **-TO BE ADDED**
+        * FailedToDeleteEventArgs.cs **-TO BE ADDED**
+        * FailedToExecuteCustomQueryEventArgs.cs **-TO BE ADDED**
+        * FailedToReadEventArgs.cs **-TO BE ADDED**
+        * FailedToUpdateEventArgs.cs **-TO BE ADDED**
