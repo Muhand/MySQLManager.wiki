@@ -1,0 +1,46 @@
+* CRUDManager.cs
+class in CRUDManager
+
+*** Description
+The CRUDManager allows you to control your database with ease, the CRUDManager takes care of opening new connection and closing it, it takes care of garbage collection, etc... It's so simple, that you only have to provide server information and then make calls to the appropriate functions, and the class will take care of the rest.
+
+CRUDManager is a cross-platform API, any OS that supports .NET Standard will also be supported with this class.
+
+Check [[https://github.com/Muhand/MySQLManager/tree/stable/Examples][Examples]] for more information.
+*** Properties
+|Property|Description|
+|IsDisposed|Will return =true= if this object is disposed otherwise it will return =false= |
+
+*** Events
+For EventArgs please refer to the Events Page
+|Event|EventArgs|Description|
+|ConnectionOpenedSuccessfully|Empty|Once the database connection is opened successfully then this event will be raised|
+|ConnectionFailedToOpen|ConnectionFailedToOpenEventArgs|If the connection fails to connect then this event will be raised|
+|ConnectionClosedSuccessfully|Empty|Once the database connection is closed successfully then this event will be raised|
+|ConnectionFailedToClose|ConnectionFailedToCloseEventArgs|If the connection fails to close then this event will be raised|
+|CreatedSuccessfully|Empty|This event will be raised when insertion to the database is successful, use =Create= function to insert data to database|
+|FailedToCreate|FailedToCreateEventArgs|This event will be raised when insertion to the database fails|
+|ReadSuccessfully|Empty|This event will be raised when reading from a database was successful, use =Read= function to read data from database|
+|FailedToRead|FailedToReadEventArgs|This event will be raised when reading from the database fails|
+|UpdatedSuccessfully|Empty|This event will be raised when updating a database is successful, use =Update= function to update a database|
+|FailedToUpdate|FailedToUpdateEventArgs|This event will be raised when updating a database fails|
+|DeletedSuccessfully|Empty|This event will be raised when deleting a record from database was successful, use =Delete= function to delete a record from database|
+|FailedToDelete|FailedToDeleteEventArgs|This event will be raised when deleting a record from database fails|
+|CustomQueryExecutedSuccessfully|Empty|This event will be raised when executing a custom query is successful, use =ExecuteCustomQuery= function to execute a custom query|
+|FailedToExecuteCustomQuery|FailedToExecuteCustomQueryEventArgs|This event will be raised when executing a custom query fails|
+
+*** Constructors
+Any non-standard parameter type can be found in the CRUDManager.Helpers section
+|Constructor|Parameter(s) type(s)|Description|
+|CRUDManager|ConnectionCredentials|This constructor takes =ConnectionCredentials= as it parameter, this constructor will build the database information and initializes the connection to the database|
+
+*** Public Methods
+Any non-standard parameter type can be found in the CRUDManager.Helpers section
+|Returns|Method|Parameter(s) type(s)|Description|
+|void|Create|string, Columns, Values|This method inserts data into the database by taking 3 different parameters. The first parameter is of type string and this will be the table name to have the data inserted into, the 2nd parameter will be the columns names to insert data into and finally the values to insert into the columns|
+|List<List<string>>|Read|string|This method takes 1 parameter and this parameter is the table name to read from. This method will read the whole table and return a multidimensional list containing rows->columns|
+|List<List<string>>|Read|string, params string[]|This is an overloaded read method. This method takes 2 parameters, the first is the table name and the second will be an array of arguments containing names of columns to read from. This method will return a multidimensional list containing rows->columns. It's important to keep in mind if the 2nd parameter is set to =null= then the method will read the entire table|
+|List<List<string>>|Read|string, Field[] conditions|This is an overloaded read method. This method takes 2 parameters, the first is the table name and the second will be an array of conditions (Refer to CRUDManager.Helpers for more information regarding Field type) containing the conditions that must be met in order to read, e.g. reading a specific ID. This method will return a multidimensional list containing rows->columns.|
+
+
+
